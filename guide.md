@@ -1,6 +1,5 @@
 # CharForge — V1 Interactive Practice Guide
 
-**Repository:** `NeuralN`  
 **Mandatory Rule:** Every member must complete all 14 daily Colab practice cells and pass the automated `assert` tests before moving to V2.
 
 ## Interactive Colab Lab (Days 1–14)
