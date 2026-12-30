@@ -1,6 +1,6 @@
 # CharForge — V1 Interactive Practice Guide
 
-**Mandatory Rule:** Every member must complete all 14 daily Colab practice cells and pass the automated `assert` tests before moving to V2.
+**Mandatory Rule:** Every member must complete all 14 daily Colab practice cells and pass the automated `assert` tests .
 
 ## Interactive Colab Lab (Days 1–14)
 
