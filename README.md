@@ -2,7 +2,7 @@
 
 # CharForge (NeuralN)
 
-A character-level, decoder-only Transformer language model built **from scratch in pure NumPy** over 6 weeks (42 days) — no PyTorch, no TensorFlow, no autograd libraries.
+A character-level, decoder-only Transformer language model built **from scratch in pure NumPy** over 6 weeks (42 days) 
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1EzVvSHoDgdhRKIRO8zkwsZ6N0qxzPHIi)
 
