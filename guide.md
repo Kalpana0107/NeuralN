@@ -6,7 +6,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1EzVvSHoDgdhRKIRO8zkwsZ6N0qxzPHIi)
 
-* **Colab Notebook:** [CharForge_V1_Interactive_Lab.ipynb](https://colab.research.google.com/drive/1EzVvSHoDgdhRKIRO8zkwsZ6N0qxzPHIi)
+* **Colab Notebook:** [NeuralN_V1_Lab.ipynb](https://colab.research.google.com/drive/1EzVvSHoDgdhRKIRO8zkwsZ6N0qxzPHIi)
 * **How to Use:** Open the notebook above → click **File → Save a copy in Drive** → write your pure-NumPy/Python code in the empty cells under each Step heading → run the Automated Test cell at the bottom of each day.
 
 ## Master Reference Docs
